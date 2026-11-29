@@ -43,6 +43,7 @@
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/guptaakshara24/leetcodee/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2942-find-words-containing-character](https://github.com/guptaakshara24/leetcodee/tree/main/2942-find-words-containing-character/) | Easy |
 | [3024-type-of-triangle](https://github.com/guptaakshara24/leetcodee/tree/main/3024-type-of-triangle/) | Easy |
+| [3046-split-the-array](https://github.com/guptaakshara24/leetcodee/tree/main/3046-split-the-array/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/guptaakshara24/leetcodee/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3285-find-indices-of-stable-mountains](https://github.com/guptaakshara24/leetcodee/tree/main/3285-find-indices-of-stable-mountains/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/guptaakshara24/leetcodee/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
@@ -190,6 +191,7 @@
 | [0169-majority-element](https://github.com/guptaakshara24/leetcodee/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/guptaakshara24/leetcodee/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/guptaakshara24/leetcodee/tree/main/0268-missing-number/) | Easy |
+| [3046-split-the-array](https://github.com/guptaakshara24/leetcodee/tree/main/3046-split-the-array/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -268,6 +270,7 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/guptaakshara24/leetcodee/tree/main/0169-majority-element/) | Easy |
 | [1704-determine-if-string-halves-are-alike](https://github.com/guptaakshara24/leetcodee/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
+| [3046-split-the-array](https://github.com/guptaakshara24/leetcodee/tree/main/3046-split-the-array/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
