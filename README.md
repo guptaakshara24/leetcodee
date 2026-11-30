@@ -58,6 +58,7 @@
 | [0392-is-subsequence](https://github.com/guptaakshara24/leetcodee/tree/main/0392-is-subsequence/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guptaakshara24/leetcodee/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/guptaakshara24/leetcodee/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2938-separate-black-and-white-balls](https://github.com/guptaakshara24/leetcodee/tree/main/2938-separate-black-and-white-balls/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/guptaakshara24/leetcodee/tree/main/3794-reverse-string-prefix/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -89,6 +90,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/guptaakshara24/leetcodee/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/guptaakshara24/leetcodee/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/guptaakshara24/leetcodee/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [2938-separate-black-and-white-balls](https://github.com/guptaakshara24/leetcodee/tree/main/2938-separate-black-and-white-balls/) | Medium |
 | [2942-find-words-containing-character](https://github.com/guptaakshara24/leetcodee/tree/main/2942-find-words-containing-character/) | Easy |
 | [3210-find-the-encrypted-string](https://github.com/guptaakshara24/leetcodee/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3340-check-balanced-string](https://github.com/guptaakshara24/leetcodee/tree/main/3340-check-balanced-string/) | Easy |
@@ -151,6 +153,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/guptaakshara24/leetcodee/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [2938-separate-black-and-white-balls](https://github.com/guptaakshara24/leetcodee/tree/main/2938-separate-black-and-white-balls/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
