@@ -63,6 +63,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/guptaakshara24/leetcodee/tree/main/0258-add-digits/) | Easy |
 | [0682-baseball-game](https://github.com/guptaakshara24/leetcodee/tree/main/0682-baseball-game/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/guptaakshara24/leetcodee/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/guptaakshara24/leetcodee/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -115,6 +116,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/guptaakshara24/leetcodee/tree/main/0189-rotate-array/) | Medium |
+| [0258-add-digits](https://github.com/guptaakshara24/leetcodee/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/guptaakshara24/leetcodee/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/guptaakshara24/leetcodee/tree/main/0268-missing-number/) | Easy |
 | [0292-nim-game](https://github.com/guptaakshara24/leetcodee/tree/main/0292-nim-game/) | Easy |
@@ -147,6 +149,7 @@
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/guptaakshara24/leetcodee/tree/main/0258-add-digits/) | Easy |
 | [1952-three-divisors](https://github.com/guptaakshara24/leetcodee/tree/main/1952-three-divisors/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/guptaakshara24/leetcodee/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 ## Greedy
