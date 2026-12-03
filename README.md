@@ -136,6 +136,7 @@
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/guptaakshara24/leetcodee/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3360-stone-removal-game](https://github.com/guptaakshara24/leetcodee/tree/main/3360-stone-removal-game/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/guptaakshara24/leetcodee/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
+| [3492-maximum-containers-on-a-ship](https://github.com/guptaakshara24/leetcodee/tree/main/3492-maximum-containers-on-a-ship/) | Easy |
 | [3516-find-closest-person](https://github.com/guptaakshara24/leetcodee/tree/main/3516-find-closest-person/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/guptaakshara24/leetcodee/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3894-traffic-signal-color](https://github.com/guptaakshara24/leetcodee/tree/main/3894-traffic-signal-color/) | Easy |
