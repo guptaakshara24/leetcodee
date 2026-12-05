@@ -94,6 +94,7 @@
 | [2938-separate-black-and-white-balls](https://github.com/guptaakshara24/leetcodee/tree/main/2938-separate-black-and-white-balls/) | Medium |
 | [2942-find-words-containing-character](https://github.com/guptaakshara24/leetcodee/tree/main/2942-find-words-containing-character/) | Easy |
 | [3210-find-the-encrypted-string](https://github.com/guptaakshara24/leetcodee/tree/main/3210-find-the-encrypted-string/) | Easy |
+| [3227-vowels-game-in-a-string](https://github.com/guptaakshara24/leetcodee/tree/main/3227-vowels-game-in-a-string/) | Medium |
 | [3340-check-balanced-string](https://github.com/guptaakshara24/leetcodee/tree/main/3340-check-balanced-string/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/guptaakshara24/leetcodee/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/guptaakshara24/leetcodee/tree/main/3794-reverse-string-prefix/) | Easy |
@@ -132,6 +133,7 @@
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/guptaakshara24/leetcodee/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 | [3024-type-of-triangle](https://github.com/guptaakshara24/leetcodee/tree/main/3024-type-of-triangle/) | Easy |
 | [3099-harshad-number](https://github.com/guptaakshara24/leetcodee/tree/main/3099-harshad-number/) | Easy |
+| [3227-vowels-game-in-a-string](https://github.com/guptaakshara24/leetcodee/tree/main/3227-vowels-game-in-a-string/) | Medium |
 | [3232-find-if-digit-game-can-be-won](https://github.com/guptaakshara24/leetcodee/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/guptaakshara24/leetcodee/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3360-stone-removal-game](https://github.com/guptaakshara24/leetcodee/tree/main/3360-stone-removal-game/) | Easy |
@@ -236,6 +238,7 @@
 | [0292-nim-game](https://github.com/guptaakshara24/leetcodee/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/guptaakshara24/leetcodee/tree/main/0319-bulb-switcher/) | Medium |
 | [1025-divisor-game](https://github.com/guptaakshara24/leetcodee/tree/main/1025-divisor-game/) | Easy |
+| [3227-vowels-game-in-a-string](https://github.com/guptaakshara24/leetcodee/tree/main/3227-vowels-game-in-a-string/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -245,6 +248,7 @@
 | ------- | ------- |
 | [0292-nim-game](https://github.com/guptaakshara24/leetcodee/tree/main/0292-nim-game/) | Easy |
 | [1025-divisor-game](https://github.com/guptaakshara24/leetcodee/tree/main/1025-divisor-game/) | Easy |
+| [3227-vowels-game-in-a-string](https://github.com/guptaakshara24/leetcodee/tree/main/3227-vowels-game-in-a-string/) | Medium |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
