@@ -31,6 +31,7 @@
 | [0169-majority-element](https://github.com/guptaakshara24/leetcodee/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/guptaakshara24/leetcodee/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/guptaakshara24/leetcodee/tree/main/0268-missing-number/) | Easy |
+| [0274-h-index](https://github.com/guptaakshara24/leetcodee/tree/main/0274-h-index/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/guptaakshara24/leetcodee/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/guptaakshara24/leetcodee/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/guptaakshara24/leetcodee/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -216,6 +217,7 @@
 | [0169-majority-element](https://github.com/guptaakshara24/leetcodee/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/guptaakshara24/leetcodee/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/guptaakshara24/leetcodee/tree/main/0268-missing-number/) | Easy |
+| [0274-h-index](https://github.com/guptaakshara24/leetcodee/tree/main/0274-h-index/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/guptaakshara24/leetcodee/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guptaakshara24/leetcodee/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/guptaakshara24/leetcodee/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
@@ -304,4 +306,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1952-three-divisors](https://github.com/guptaakshara24/leetcodee/tree/main/1952-three-divisors/) | Easy |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0274-h-index](https://github.com/guptaakshara24/leetcodee/tree/main/0274-h-index/) | Medium |
 <!---LeetCode Topics End-->
