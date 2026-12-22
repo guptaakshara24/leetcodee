@@ -112,6 +112,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/guptaakshara24/leetcodee/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [2938-separate-black-and-white-balls](https://github.com/guptaakshara24/leetcodee/tree/main/2938-separate-black-and-white-balls/) | Medium |
 | [2942-find-words-containing-character](https://github.com/guptaakshara24/leetcodee/tree/main/2942-find-words-containing-character/) | Easy |
+| [3019-number-of-changing-keys](https://github.com/guptaakshara24/leetcodee/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3210-find-the-encrypted-string](https://github.com/guptaakshara24/leetcodee/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3227-vowels-game-in-a-string](https://github.com/guptaakshara24/leetcodee/tree/main/3227-vowels-game-in-a-string/) | Medium |
 | [3340-check-balanced-string](https://github.com/guptaakshara24/leetcodee/tree/main/3340-check-balanced-string/) | Easy |
