@@ -13,12 +13,14 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/guptaakshara24/leetcodee/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/guptaakshara24/leetcodee/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/guptaakshara24/leetcodee/tree/main/0226-invert-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/guptaakshara24/leetcodee/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/guptaakshara24/leetcodee/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/guptaakshara24/leetcodee/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/guptaakshara24/leetcodee/tree/main/0226-invert-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/guptaakshara24/leetcodee/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -144,6 +146,7 @@
 | [0319-bulb-switcher](https://github.com/guptaakshara24/leetcodee/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/guptaakshara24/leetcodee/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/guptaakshara24/leetcodee/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/guptaakshara24/leetcodee/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1025-divisor-game](https://github.com/guptaakshara24/leetcodee/tree/main/1025-divisor-game/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/guptaakshara24/leetcodee/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/guptaakshara24/leetcodee/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
@@ -214,6 +217,7 @@
 | [0191-number-of-1-bits](https://github.com/guptaakshara24/leetcodee/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/guptaakshara24/leetcodee/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/guptaakshara24/leetcodee/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/guptaakshara24/leetcodee/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/guptaakshara24/leetcodee/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
